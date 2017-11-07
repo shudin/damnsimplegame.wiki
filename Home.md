@@ -1,0 +1,1 @@
+The anti-OOP version.
